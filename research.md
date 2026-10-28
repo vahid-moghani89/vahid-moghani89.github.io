@@ -64,7 +64,7 @@ disambiguating_wp_url: "/documents/Disambiguating.pdf"
 
 <details class="accordion" markdown="1">
 <summary>
-  <span class="paper-title">Using Interior Information to Estimate Aggregate Effects in Ordered Multi-Threshold Regression Discontinuity Designs</span>
+  <span class="paper-title">Combining Boundary and Interior Information in Ordered Multi-Threshold Regression Discontinuity Designs</span>
   <span class="paper-meta">With Saeed Badri | <a class="paper-link" href="{{ page.rdd_wp_url }}" target="_blank" rel="noopener noreferrer">Working paper</a></span>
 </summary>
 <div class="content" markdown="1">
