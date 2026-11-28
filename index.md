@@ -50,7 +50,7 @@ title: "Home"
     </p>
     <p class="spotlight-companion">
       <span class="spotlight-label">Companion paper</span>
-      <a class="paper-link" href="https://papers.tinbergen.nl/26056.pdf" target="_blank" rel="noopener noreferrer">When Is the Mover-Design Event Study Coefficient a Place-Effect Share?</a>
+      <a class="paper-link" href="{{ '/documents/MoverDesign.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Identification in Mover Designs</a>
     </p>
   </div>
   <div class="spotlight-actions">

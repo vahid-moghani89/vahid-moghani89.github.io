@@ -4,7 +4,8 @@ title: "Research"
 permalink: /research/
 rdd_wp_url: "/documents/Moghani_Badri_RDD_MultipleThresholds.pdf"
 firm_wp_url: "/documents/FirmsHealth.pdf"
-mover_wp_url: "https://papers.tinbergen.nl/26056.pdf"
+mover_wp_url: "/documents/MoverDesign.pdf"
+mover_old_wp_url: "https://papers.tinbergen.nl/26056.pdf"
 disambiguating_wp_url: "/documents/Disambiguating.pdf"
 ---
 
@@ -29,11 +30,13 @@ disambiguating_wp_url: "/documents/Disambiguating.pdf"
 
 <details class="accordion" id="companion" markdown="1">
 <summary>
-  <span class="paper-title">When Is the Mover-Design Event Study Coefficient a Place-Effect Share?</span>
+  <span class="paper-title">Identification in Mover Designs</span>
   <span class="paper-meta">Companion Paper to the Job Market Paper | <a class="paper-link" href="{{ page.mover_wp_url }}" target="_blank" rel="noopener noreferrer">Working paper</a></span>
 </summary>
 <div class="content" markdown="1">
-**Abstract** - Mover-design event studies are a leading approach to separating place effects from sorting. The coefficient is often interpreted as the share of cross-sectional variation in location means due to places. I show the coefficient depends on how movers connect locations: two economies can be identical in place effects, sorting, and location means, yet deliver different mover coefficients. Only under *directional isotropy*, a testable condition, does the coefficient permit a cross-sectional reading: it averages the variance share of place effects and the share that equalizing them removes. An illustration in Dutch employer--employee wage data rejects the condition.
+**Abstract** - Mover designs regress movers' changes in outcome on the gap in mean outcomes between destination and origin. The coefficient is read as the slope that random assignment to locations would produce: how much better people do where residents do one unit better. I show that it equals this slope, whatever the place effects, if and only if movers' routes are aligned. Alignment means that, for every location, the gaps in mean outcomes to the locations its movers connect it to sum, up to a common factor, to what random assignment would give. Mover flows and mean outcomes suffice to check alignment. When alignment fails, the coefficient places no restriction on the slope, even with additive effects and exogenous mobility. Yet under nonnegative sorting between person and place effects, the coefficient bounds the slope. For childhood moves across U.S. commuting zones, the bounds for adult income are 0.25 and 0.88.
+
+*Earlier draft* - An earlier draft, titled "When Is the Mover-Design Event Study Coefficient a Place-Effect Share?", is available as <a class="paper-link" href="{{ page.mover_old_wp_url }}" target="_blank" rel="noopener noreferrer">Tinbergen Institute Discussion Paper 26-056</a>.
 
 *Relation to the job market paper* - This paper makes precise what mover-design event-study coefficients do and do not identify, a question the literature had left implicit. The coefficient maps into a cross-sectional share only under a testable restriction on mobility patterns, and even then it recovers a share of the dispersion in firm averages, not the contribution of firms to expenditure differences across individual workers. That distinction is why the job market paper estimates the latter object directly rather than relying on the event-study share.
 </div>
