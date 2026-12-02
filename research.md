@@ -38,7 +38,7 @@ disambiguating_wp_url: "/documents/Disambiguating.pdf"
 
 *Earlier draft* - An earlier draft, titled "When Is the Mover-Design Event Study Coefficient a Place-Effect Share?", is available as <a class="paper-link" href="{{ page.mover_old_wp_url }}" target="_blank" rel="noopener noreferrer">Tinbergen Institute Discussion Paper 26-056</a>.
 
-*Relation to the job market paper* - This paper makes precise what mover-design event-study coefficients do and do not identify, a question the literature had left implicit. The coefficient maps into a cross-sectional share only under a testable restriction on mobility patterns, and even then it recovers a share of the dispersion in firm averages, not the contribution of firms to expenditure differences across individual workers. That distinction is why the job market paper estimates the latter object directly rather than relying on the event-study share.
+*Relation to the job market paper* - This paper grew out of the job market paper and characterizes what mover-design coefficients identify.
 </div>
 </details>
 </section>
